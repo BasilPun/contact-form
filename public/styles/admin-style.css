@@ -12,3 +12,18 @@ main{
     gap: 3rem;
     margin-top: 2rem;
 }
+
+#header-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+#logout{
+    background-color: red;
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}

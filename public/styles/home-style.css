@@ -97,7 +97,7 @@ main {
     display: none;
 }
 
-#submit-button{
+#submit-button, #login-button{
     border: none;
     background-color: var(--darkblue);
     border-color: var(--darkblue);
@@ -137,6 +137,10 @@ textarea{
 }
 
 #fname, #lname, #job-title, #company, #linkedin,
-#email, #met, #met-other{
+#email, #met, #met-other, #username, #password, #login-button{
     width: 100%;
+}
+
+#login-button, #password-box, #username-box{
+    margin-top: 1rem;
 }
