@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--grey);
+}
+
+:root{
+    --white: #ffffff;
+    --lildarkerwhite: #f4f6f8;
+    --grey: #d9dee3;
+    --systemgrey: #8b97a3;
+    --darkblue: #1f2933;
+}
+
+main {
+    width: 80%;
+    margin: 2rem auto;
+    padding: 1rem 2rem 2.5rem 2rem;
+    border: 0.5px solid var(--darkblue);
+    background-color: var(--lildarkerwhite);
+    border-radius: 1rem;
+    text-align: center;
+
+    display: grid;
+    grid-template-areas:
+        "portfolio-header"
+        "portfolio-desc"
+        "sdev-301-box"
+        "sdev-305-box";
+    gap: 1rem;
+}
+
+#portfolio-header{
+    grid-area: portfolio-header;
+}
+
+#profolio-desc{
+    grid-area: portfolio-desc;
+}
+
+#sdev-301-box{
+    grid-area: sdev-301-box;
+}
+
+#sdev-305-box{
+    grid-area: sdev-305-box;
+}
+
+#sdev-301-box{
+    display: grid;
+    gap: 2rem;
+    grid-template-areas:
+        "header header"
+        "overview overview"
+        "aab-game aab-game"
+        "debug-difficulty title-bg";
+}
+
+#sdev-301-box-header{
+    grid-area: header;
+}
+
+#sdev-301-box #overview{
+    grid-area: overview;
+}
+
+#aab-game{
+    grid-area: aab-game;
+}
+
+#debug-difficulty{
+    grid-area: debug-difficulty;
+}
+
+#title-bg{
+    grid-area: title-bg;
+}
+
+#sdev-301-box img{
+    width: 360px;
+    height: 240px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    display: block;
+    margin: 0 auto;
+
+    max-width: 100%;
+}
+
+
+#project-link{
+    background-color: var(--darkblue);
+    padding: 16px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: var(--white);
+    display: block;
+    text-align: center;
+}
+
+.feature, #overview{
+    border: 1px dashed var(--darkblue);
+    border-radius: 1rem;
+    padding-top:1rem;
+    padding-bottom: 1rem;
+}
