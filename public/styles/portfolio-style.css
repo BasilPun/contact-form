@@ -91,7 +91,7 @@ main {
 }
 
 
-#project-link{
+.project-link{
     background-color: var(--darkblue);
     padding: 16px 16px;
     border-radius: 5px;
@@ -101,9 +101,49 @@ main {
     text-align: center;
 }
 
-.feature, #overview{
+.feature, #overview, #portfolio{
     border: 1px dashed var(--darkblue);
     border-radius: 1rem;
     padding-top:1rem;
     padding-bottom: 1rem;
+}
+
+#sdev-305-box{
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "header header"
+        "job-board job-board"
+        "portfolio portfolio"
+        "portfolio-resume portfolio-admin";
+}
+
+#sdev-305-box-header{
+    grid-area: header;
+}
+
+#job-board{
+    grid-area: job-board;
+}
+
+#portfolio{
+    grid-area: portfolio;
+}
+
+#portfolio-resume{
+    grid-area: portfolio-resume;
+}
+
+#portfolio-admin{
+    grid-area: portfolio-admin;
+}
+
+#sdev-305-box img{
+    width: 480px;
+    height: 320px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
 }
