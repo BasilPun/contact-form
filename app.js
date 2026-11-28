@@ -39,6 +39,11 @@ app.get('/', (req, res) =>{
     res.render('resume');
 });
 
+app.get('/portfolio', (req, res) =>{
+    res.render('portfolio');
+});
+
+
 app.get('/contact-form', (req, res) =>{
     res.render('contact-form');
 });
