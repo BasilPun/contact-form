@@ -2,6 +2,7 @@ import express from 'express';
 import mysql2 from 'mysql2';
 import dotenv from 'dotenv';
 import session from 'express-session';
+import { validateReq } from './validation.js';
 
 const app = express();
 const PORT = 3002;
@@ -85,6 +86,13 @@ app.post('/login', (req,res) =>{
 app.post('/confirm', async (req, res) =>{
     const data_input = req.body;
     data_input.timestamp = new Date();
+
+    const valid = validateReq(data_input);
+    if(!valid.isValid){
+        console.log(valid);
+        res.render('contact-form', {errors: valid.errors });
+        return;
+    }
 
     const sql_insert = 'INSERT INTO contact_requests (fname, lname, job_title, company, linkedin, email, met, met_other, message, mailing_list, email_format, timestamp) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)';
 
