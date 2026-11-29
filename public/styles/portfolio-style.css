@@ -101,7 +101,7 @@ main {
     text-align: center;
 }
 
-.feature, #overview, #portfolio{
+.feature, #overview, #portfolio, #job-board{
     border: 1px dashed var(--darkblue);
     border-radius: 1rem;
     padding-top:1rem;
@@ -146,4 +146,36 @@ main {
     display: block;
     margin: 0 auto;
     max-width: 100%;
+}
+
+#job-board{
+    grid-area: job-board;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "header header"
+        "starting-page user-view"
+        "description description"
+        "link link";
+}
+
+#job-board-header{
+    grid-area: header;
+}
+
+#job-board-starting-page{
+    grid-area: starting-page;
+}
+
+#job-board-user-view{
+    grid-area: user-view;
+}
+
+#job-board-desc{
+    grid-area: description;
+}
+
+#job-board .project-link{
+    grid-area: link;
 }
