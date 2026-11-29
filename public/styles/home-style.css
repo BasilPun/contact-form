@@ -150,3 +150,7 @@ textarea{
     font-weight: bold;
     text-align: center;
  }
+
+ .login-error{
+    color: red;
+ }
