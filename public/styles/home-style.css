@@ -144,3 +144,9 @@ textarea{
 #login-button, #password-box, #username-box{
     margin-top: 1rem;
 }
+
+ #spoof-error{
+    color: red;
+    font-weight: bold;
+    text-align: center;
+ }

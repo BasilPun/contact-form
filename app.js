@@ -46,7 +46,8 @@ app.get('/portfolio', (req, res) =>{
 
 
 app.get('/contact-form', (req, res) =>{
-    res.render('contact-form');
+    const errors = [];
+    res.render('contact-form', {errors});
 });
 
 app.get('/admin', requireLogin, async(req, res) =>{
