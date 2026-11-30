@@ -179,3 +179,39 @@ main {
 #job-board .project-link{
     grid-area: link;
 }
+
+@media screen and (max-width: 1024px){
+    main{
+        width: 90%;
+    }
+
+    #sdev-301-box{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "overview"
+            "aab-game"
+            "debug-difficulty"
+            "title-bg";
+    }
+
+    #sdev-305-box{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "job-board"
+            "portfolio"
+            "portfolio-resume"
+            "portfolio-admin";
+    }
+
+    #job-board{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "starting-page"
+            "user-view"
+            "description"
+            "link";
+    }
+}
