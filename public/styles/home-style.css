@@ -154,3 +154,63 @@ textarea{
  .login-error{
     color: red;
  }
+
+@media screen and (max-width: 1024px){
+    main{
+        width: 85%;
+        padding: 1rem;
+    }
+
+    #contact-form{
+        grid-template-areas:
+            "header header"
+            "fname lname"
+            "job-title company"
+            "linkedin email"
+            "metbox metbox"
+            "message message"
+            "mailing-list mailing-list"
+            "email-format email-format"
+            "submit submit";
+    }
+
+    #metbox{
+        grid-template-areas:
+            "metbox-met metbox-other";
+    }
+}
+
+ @media screen and (max-width: 600px){
+    main{
+        width: 90%;
+        padding: 1rem;
+        margin: 1rem auto;
+        box-sizing: border-box;
+    }
+
+    #contact-form{
+        grid-template-areas:
+            "header"
+            "fname"
+            "lname"
+            "job-title"
+            "company"
+            "linkedin"
+            "email"
+            "metbox"
+            "message"
+            "mailing-list"
+            "email-format"
+            "submit";
+    }
+
+    #metbox{
+        grid-template-areas:
+            "metbox-met"
+            "metbox-other";
+    }
+
+    #contact-form-header{
+        text-align: center;
+    }
+}
