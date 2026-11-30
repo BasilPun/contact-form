@@ -8,16 +8,17 @@ main{
     flex-direction: column;
 
     justify-content: center;
-    align-items: center;  
     gap: 3rem;
     margin-top: 2rem;
 }
+
 
 #header-box {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 2.5rem;
+    align-self: center;
 }
 
 #logout{
